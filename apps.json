@@ -1,12 +1,12 @@
 {
   "apps": {
     "com.caranelovelife": {
-      "versionCode": 32,
-      "versionName": "0.1.32",
+      "versionCode": 33,
+      "versionName": "0.1.33",
       "updateLog": "",
       "forceUpdate": false,
-      "apkUrl": "https://lylliu05.github.io/CaraneBlog/downloads/CaraneLoveLifev0.1.32.apk",
-      "fileSize": "56 MB",
+      "apkUrl": "https://lylliu05.github.io/CaraneBlog/downloads/CaraneLoveLifev0.1.33.apk",
+      "fileSize": "69 MB",
       "minSupportVersion": 0
     },
     "com.caraneplan.app": {

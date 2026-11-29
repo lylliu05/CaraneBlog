@@ -18,5 +18,35 @@ const RECOMMENDED = [
     "downloadUrl": "recommend/apps/apk.1.apk",
     "docUrl": "",
     "link": ""
+  },
+  {
+    "id": "rufus-4.15_x86",
+    "name": "rufus-4.15_x8",
+    "icon": "⭐",
+    "version": "v4.15",
+    "platform": "Windows",
+    "tagline": "",
+    "description": "",
+    "tags": [],
+    "fileSize": "1.8 MB",
+    "updateDate": "",
+    "downloadUrl": "recommend/apps/rufus-4.15_x86.exe",
+    "docUrl": "",
+    "link": ""
+  },
+  {
+    "id": "rustdesk-1.5.3-x86_64",
+    "name": "rustdesk-1.5.3-x86_6",
+    "icon": "⭐",
+    "version": "v1.5.3",
+    "platform": "Windows",
+    "tagline": "",
+    "description": "",
+    "tags": [],
+    "fileSize": "25 MB",
+    "updateDate": "",
+    "downloadUrl": "recommend/apps/rustdesk-1.5.3-x86_64.exe",
+    "docUrl": "",
+    "link": ""
   }
 ];
